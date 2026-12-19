@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xenoax-studio"
+version = "2.0.0"
+description = "Xenoax Studio Recorder v2.0 — Pro Desktop & Mobile Companion Creator Suite"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

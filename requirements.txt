@@ -1,0 +1,14 @@
+customtkinter>=5.2.2
+opencv-python>=4.9.0.80
+numpy>=1.26.4
+mss>=9.0.1
+PyAudioWPatch>=0.2.12.6
+pycaw>=20240210
+comtypes>=1.4.1
+imageio-ffmpeg>=0.5.1
+Pillow>=10.3.0
+SpeechRecognition>=3.10.4
+edge-tts>=6.1.12
+qrcode>=7.4.2
+aiohttp>=3.9.5
+pywebview
