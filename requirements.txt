@@ -12,3 +12,5 @@ edge-tts>=6.1.12
 qrcode>=7.4.2
 aiohttp>=3.9.5
 pywebview
+
+tkinterweb
